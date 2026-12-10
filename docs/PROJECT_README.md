@@ -71,6 +71,7 @@ python layers/region/adoption_maps.py           #     도입 지도 4장 (2014�
 python layers/trade/example_figure.py            #     투영・멀티플렉스 예시 그림 (4개국) → figures/method_투영멀티플렉스_예시.png (D, stage2.py 다음, 몇 초)
 python analysis/validation/sim_scenarios.py     # 11. V1: 가상 데이터 S0・S1・S2로 검정 성능 확인 (B, 1분 안팎)
 python analysis/validation/sensitivity.py       # 12. V4: 동일 가중, 그룹 하나 빼기, 나라 하나씩 빼기, BH, 효과 크기 (C, 2~5 다 끝난 뒤)
+python analysis/stage5_extra.py               # 13. 발표 후 추가 검정 (보고서 5장 표 7~10): 건강 목적・2014년 이후 표본, 언어・식민 중복 유형, 소득 기준연도 (A, 2~5 다 끝난 뒤, 몇 초)
 ```
 
 - 3번: ICOW 식민 자료・countrycode 변환표는 재배포 금지라 git에 없음. 이 스크립트가 `layers/language/_external/`에 받아 옴 (git 제외). 빼먹으면 언어 `make_layer.py`가 `ICOW 없음`으로 멈춤
