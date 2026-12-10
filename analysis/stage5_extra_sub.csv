@@ -1,0 +1,84 @@
+kind,group,n_adopters,n_pairs,mean_gap_real,mean_gap_fake_avg_basic,p_basic,mean_gap_fake_avg_continent,p_continent,interpret,source
+trade_top3,ALL,46,32,8.75,9.15,0.4026,8.92,0.4605,True,analysis/validation/conditional_trade3.csv
+trade_top5,ALL,66,60,7.7,9.2,0.0739,8.85,0.1199,True,analysis/validation/conditional_trade.csv
+trade_top10,ALL,90,117,7.76,9.19,0.023,8.87,0.05,True,analysis/validation/conditional_trade10.csv
+igo_each,ALL,99,508,7.74,9.16,0.001,8.1,0.1359,True,analysis/validation/conditional_igo.csv
+igo_each,ASEAN,6,15,7.93,9.01,0.3327,6.96,0.5774,True,analysis/validation/conditional_igo.csv
+igo_each,Andean,3,3,11.33,9.21,0.6673,11.42,0.5065,False,analysis/validation/conditional_igo.csv
+igo_each,CARICOM,7,21,9.05,9.26,0.4685,11.37,0.1618,True,analysis/validation/conditional_igo.csv
+igo_each,COMESA,16,120,6.23,9.16,0.0519,6.54,0.4016,True,analysis/validation/conditional_igo.csv
+igo_each,EAC,7,21,4.38,9.26,0.0529,6.6,0.2348,True,analysis/validation/conditional_igo.csv
+igo_each,ECCAS,8,28,3.18,9.14,0.019,6.67,0.04,True,analysis/validation/conditional_igo.csv
+igo_each,ECOWAS,14,91,8.87,9.19,0.4266,6.6,0.9321,True,analysis/validation/conditional_igo.csv
+igo_each,EU,13,78,12.31,9.18,0.969,11.74,0.6533,True,analysis/validation/conditional_igo.csv
+igo_each,GCC,5,10,1.2,9.15,0.005,6.71,0.0799,True,analysis/validation/conditional_igo.csv
+igo_each,LOAS,9,36,1.89,9.12,0.003,6.63,0.013,True,analysis/validation/conditional_igo.csv
+igo_each,Mercosur,5,10,14.8,9.09,0.966,11.36,0.8751,True,analysis/validation/conditional_igo.csv
+igo_each,PIF,10,45,7.53,9.14,0.2198,8.74,0.0699,True,analysis/validation/conditional_igo.csv
+igo_each,SAARC,6,15,8.07,9.23,0.3447,6.78,0.6484,True,analysis/validation/conditional_igo.csv
+igo_each,SADC,10,45,2.8,9.15,0.002,6.46,0.019,True,analysis/validation/conditional_igo.csv
+igo_each,SICA,7,21,11.62,9.29,0.8042,11.39,0.5175,True,analysis/validation/conditional_igo.csv
+subregion_each,ALL,112,381,8.28,9.19,0.042,7.81,0.9361,True,analysis/validation/conditional_subregion.csv
+subregion_each,Caribbean,5,10,7.4,9.23,0.2897,11.37,0.1059,True,analysis/validation/conditional_subregion.csv
+subregion_each,Central America,7,21,11.62,9.29,0.8042,11.39,0.5175,True,analysis/validation/conditional_subregion.csv
+subregion_each,Central Europe,2,1,10.0,8.87,0.6424,11.7,0.5145,False,analysis/validation/conditional_subregion.csv
+subregion_each,Eastern Africa,13,78,6.64,9.19,0.1049,6.55,0.5105,True,analysis/validation/conditional_subregion.csv
+subregion_each,Melanesia,2,1,15.0,8.77,0.8002,8.65,0.8631,False,analysis/validation/conditional_subregion.csv
+subregion_each,Micronesia,4,6,10.17,9.16,0.6014,8.68,0.7433,False,analysis/validation/conditional_subregion.csv
+subregion_each,Middle Africa,7,21,4.38,9.07,0.0699,6.57,0.2328,True,analysis/validation/conditional_subregion.csv
+subregion_each,North America,2,1,4.0,9.16,0.3616,11.23,0.2418,False,analysis/validation/conditional_subregion.csv
+subregion_each,Northern Africa,3,3,2.0,9.08,0.0809,6.56,0.1698,False,analysis/validation/conditional_subregion.csv
+subregion_each,Northern Europe,5,10,11.0,9.34,0.6813,11.68,0.4036,True,analysis/validation/conditional_subregion.csv
+subregion_each,Polynesia,7,21,8.76,9.25,0.4136,8.7,0.4935,True,analysis/validation/conditional_subregion.csv
+subregion_each,South America,8,28,12.96,9.21,0.9431,11.47,0.7712,True,analysis/validation/conditional_subregion.csv
+subregion_each,South-Eastern Asia,7,21,8.48,9.06,0.3936,6.95,0.7043,True,analysis/validation/conditional_subregion.csv
+subregion_each,Southeast Europe,3,3,19.33,9.18,0.992,11.72,0.952,False,analysis/validation/conditional_subregion.csv
+subregion_each,Southern Africa,2,1,3.0,9.26,0.2787,6.46,0.3876,False,analysis/validation/conditional_subregion.csv
+subregion_each,Southern Asia,6,15,8.07,9.23,0.3447,6.78,0.6484,True,analysis/validation/conditional_subregion.csv
+subregion_each,Southern Europe,2,1,4.0,9.26,0.3676,11.84,0.2388,False,analysis/validation/conditional_subregion.csv
+subregion_each,Western Africa,15,105,8.46,9.21,0.3327,6.59,0.8941,True,analysis/validation/conditional_subregion.csv
+subregion_each,Western Asia,8,28,5.64,9.13,0.0999,6.79,0.2787,True,analysis/validation/conditional_subregion.csv
+subregion_each,Western Europe,4,6,10.5,9.19,0.6174,11.42,0.3686,False,analysis/validation/conditional_subregion.csv
+border,ALL,82,106,7.52,9.19,0.022,8.06,0.2058,True,analysis/validation/conditional_border.csv
+language_each,ALL,92,1257,8.09,9.19,0.026,8.99,0.017,True,layers/language/v2_continent_language.csv
+language_each,Arabic,11,55,4.51,9.19,0.016,6.63,0.1319,True,layers/language/v2_continent_language.csv
+language_each,Aymara,2,1,17.0,8.99,0.8551,11.33,0.7642,False,layers/language/v2_continent_language.csv
+language_each,Dutch,3,3,11.33,9.0,0.6723,11.28,0.5125,False,layers/language/v2_continent_language.csv
+language_each,English,41,820,7.95,9.19,0.0899,9.05,0.0839,True,layers/language/v2_continent_language.csv
+language_each,French,23,253,7.38,9.17,0.0869,8.25,0.2168,True,layers/language/v2_continent_language.csv
+language_each,Guarani,2,1,24.0,9.05,0.97,11.05,0.9421,False,layers/language/v2_continent_language.csv
+language_each,Malay,2,1,2.0,9.24,0.2348,6.85,0.4106,False,layers/language/v2_continent_language.csv
+language_each,Portuguese,6,15,3.07,9.21,0.03,7.59,0.0759,True,layers/language/v2_continent_language.csv
+language_each,Quechua,2,1,17.0,8.99,0.8551,11.33,0.7642,False,layers/language/v2_continent_language.csv
+language_each,Samoan,2,1,3.0,9.33,0.2677,8.88,0.2268,False,layers/language/v2_continent_language.csv
+language_each,Sotho,2,1,4.0,9.0,0.3786,6.54,0.4805,False,layers/language/v2_continent_language.csv
+language_each,Spanish,16,120,12.88,9.26,0.996,11.28,0.957,True,layers/language/v2_continent_language.csv
+language_each,Swahili,4,6,3.0,9.4,0.0679,6.6,0.1828,False,layers/language/v2_continent_language.csv
+language_each,Tswana,2,1,4.0,9.0,0.3786,6.54,0.4805,False,layers/language/v2_continent_language.csv
+language_each,Venda,2,1,4.0,9.0,0.3786,6.54,0.4805,False,layers/language/v2_continent_language.csv
+language_each,Xhosa,2,1,4.0,9.0,0.3786,6.54,0.4805,False,layers/language/v2_continent_language.csv
+colony_each,ALL,90,892,7.43,9.18,0.003,8.75,0.012,True,layers/language/v2_continent_colony.csv
+colony_each,colony_BEL,4,3,7.33,9.24,0.4076,9.5,0.4935,False,layers/language/v2_continent_colony.csv
+colony_each,colony_ESP,17,16,13.38,9.35,0.8831,11.14,0.7792,True,layers/language/v2_continent_colony.csv
+colony_each,colony_FRA,18,17,6.12,9.31,0.1499,9.3,0.3656,True,layers/language/v2_continent_colony.csv
+colony_each,colony_GBR,34,33,4.45,9.19,0.003,10.0,0.005,True,layers/language/v2_continent_colony.csv
+colony_each,colony_NLD,3,2,15.5,9.05,0.8751,11.35,0.7812,False,layers/language/v2_continent_colony.csv
+colony_each,colony_PRT,6,5,3.0,9.23,0.05,9.59,0.0829,True,layers/language/v2_continent_colony.csv
+colony_each,samecol_BEL,3,3,4.67,9.35,0.2498,6.79,0.4426,False,layers/language/v2_continent_colony.csv
+colony_each,samecol_ESP,16,120,12.58,9.24,0.989,11.17,0.9351,True,layers/language/v2_continent_colony.csv
+colony_each,samecol_FRA,17,136,8.37,9.15,0.2887,6.61,0.9171,True,layers/language/v2_continent_colony.csv
+colony_each,samecol_GBR,33,528,6.12,9.16,0.006,8.61,0.009,True,layers/language/v2_continent_colony.csv
+colony_each,samecol_NLD,2,1,3.0,8.91,0.2997,11.14,0.2038,False,layers/language/v2_continent_colony.csv
+colony_each,samecol_OTTOMAN,6,15,8.6,9.09,0.4316,8.46,0.4935,True,layers/language/v2_continent_colony.csv
+colony_each,samecol_PRT,5,10,3.0,9.3,0.0539,6.68,0.1578,True,layers/language/v2_continent_colony.csv
+colony_each,samecol_RUSSIA_USSR,3,3,12.67,9.24,0.7612,8.61,0.8012,False,layers/language/v2_continent_colony.csv
+income_class_each,ALL,114,1584,9.22,9.15,0.6214,9.09,0.7812,True,analysis/validation/conditional_income.csv
+income_class_each,H,29,406,8.16,9.11,0.2098,10.26,0.01,True,analysis/validation/conditional_income.csv
+income_class_each,L,26,325,8.55,9.21,0.2817,6.63,0.988,True,analysis/validation/conditional_income.csv
+income_class_each,LM,33,528,10.49,9.14,0.9111,9.36,0.9031,True,analysis/validation/conditional_income.csv
+income_class_each,UM,26,325,9.15,9.17,0.4915,9.67,0.2857,True,analysis/validation/conditional_income.csv
+colony_variant,colony,90,892,7.43,9.18,0.003,8.75,0.012,True,layers/language/summary_language_colony.csv
+colony_variant,colony_indfrom,89,726,6.57,9.15,0.001,,,True,layers/language/summary_language_colony.csv
+colony_variant,colony_overseas,80,839,7.5,9.18,0.005,,,True,layers/language/summary_language_colony.csv
+colony_variant,colony_with_dependencies,98,903,7.41,9.18,0.002,,,True,layers/language/summary_language_colony.csv
+colony_variant,colony_successor,92,901,7.49,9.18,0.003,,,True,layers/language/summary_language_colony.csv
